@@ -3,17 +3,17 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>SwitchFlip: Claude set up right for Denver businesses, and kept that way</title>
-<meta name="description" content="SwitchFlip is a Denver applied AI company for small and mid-size businesses. We set up Anthropic's Claude in the apps you already use, train your team, and keep it tuned as new features ship.">
+<title>SwitchFlip: Applied AI engineers for Denver businesses</title>
+<meta name="description" content="SwitchFlip is a Denver company of applied AI engineers specializing in Anthropic's Claude. We set up AI in the apps you already use, train your team, and keep it tuned as new features ship. One-on-one coaching is $99 an hour.">
 <meta property="og:title" content="SwitchFlip">
-<meta property="og:description" content="Claude set up right for your business, and kept that way. Setup, a monthly care plan, and training for Denver-area small and mid-size businesses.">
+<meta property="og:description" content="AI set up right for your business, and kept that way. Setup, a monthly care plan, training, and 1:1 coaching from applied AI engineers specializing in Anthropic's Claude.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://switchflip.ai/">
 <meta property="og:site_name" content="SwitchFlip">
 <meta property="og:image" content="https://switchflip.ai/img/share.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="SwitchFlip. Claude, set up right for your business. And kept that way.">
+<meta property="og:image:alt" content="SwitchFlip. AI, set up right for your business. And kept that way. Applied AI engineers specializing in Anthropic's Claude.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://switchflip.ai/img/share.png">
 <link rel="canonical" href="https://switchflip.ai/">
@@ -75,6 +75,7 @@ header{position:sticky;top:0;z-index:10;background:rgba(251,250,253,.9);-webkit-
 .hero{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(0,.92fr);gap:64px;align-items:center;padding-top:72px;padding-bottom:104px}
 h1{font-size:clamp(44px,5.5vw,80px);line-height:1.04;letter-spacing:-.028em}
 h1 em{font-style:italic}
+.kicker{display:block;font-size:14px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);margin-bottom:20px}
 .lede{font-size:19px;max-width:540px;margin:28px 0 36px}
 .cta-row{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px}
 .cta-row .note{font-size:15px;color:var(--muted)}
@@ -202,6 +203,12 @@ h2{font-size:clamp(36px,3.8vw,54px);line-height:1.08;letter-spacing:-.022em}
 .offer ul{list-style:none;margin:20px 0 0;padding:0}
 .offer li{display:grid;grid-template-columns:18px minmax(0,1fr);gap:12px;padding:10px 0;border-top:1px solid var(--line-soft);font-size:15px;line-height:1.5}
 .offer li svg{width:18px;height:18px;margin-top:2px;color:var(--accent)}
+/* 1:1 coaching: a full-width card under the three offers */
+.offer.coach{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8px 56px;align-items:center;margin-top:24px}
+.coach-main{display:flex;flex-direction:column}
+.coach-main p{font-size:16px;line-height:1.6}
+.offer.coach ul{margin:0}
+.offer.coach li:first-child{border-top:0}
 .extras{margin-top:28px;padding:24px 30px;border:1px dashed var(--off);border-radius:18px;font-size:16px;line-height:1.6}
 .extras strong{color:var(--ink);font-weight:500}
 .pricing-note{margin-top:18px;font-size:15px;color:var(--muted)}
@@ -234,7 +241,9 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
   h1{font-size:clamp(44px,7.6vw,68px)}
   .lede{max-width:620px}
   .nav ul{gap:22px}
-  .row,.fit,.offers,.why{grid-template-columns:minmax(0,1fr)}
+  .row,.fit,.offers,.why,.offer.coach{grid-template-columns:minmax(0,1fr)}
+  .offer.coach ul{margin-top:20px}
+  .offer.coach li:first-child{border-top:1px solid var(--line-soft)}
   .why{gap:28px}
   .track{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:44px}
   .track::before,.track::after{display:none}
@@ -260,6 +269,7 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
   .nav{height:68px}
   .nav ul{padding:6px 20px 14px}
   .hero{padding-top:36px;padding-bottom:72px;gap:40px}
+  .kicker{font-size:13px;margin-bottom:16px}
   .lede{font-size:18px;margin:22px 0 28px}
   section{padding:72px 0}
   #contact{padding:80px 0}
@@ -296,7 +306,7 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
 }
 </style>
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"ProfessionalService","name":"SwitchFlip LLC","url":"https://switchflip.ai/","email":"jake@switchflip.ai","description":"Applied AI setup, monthly care plans, and training with Anthropic's Claude for small and mid-size businesses.","areaServed":[{"@type":"City","name":"Denver"},{"@type":"City","name":"Westminster"},{"@type":"City","name":"Arvada"},{"@type":"City","name":"Lakewood"},{"@type":"City","name":"Boulder"}]}
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"SwitchFlip LLC","url":"https://switchflip.ai/","email":"jake@switchflip.ai","description":"Applied AI engineers specializing in Anthropic's Claude. Setup, monthly care plans, training, and one-on-one coaching for small and mid-size businesses.","makesOffer":[{"@type":"Offer","name":"One-on-one AI coaching","description":"Personal one-on-one coaching, billed by the hour.","priceSpecification":{"@type":"UnitPriceSpecification","price":"99","priceCurrency":"USD","unitCode":"HUR"}}],"areaServed":[{"@type":"City","name":"Denver"},{"@type":"City","name":"Westminster"},{"@type":"City","name":"Arvada"},{"@type":"City","name":"Lakewood"},{"@type":"City","name":"Boulder"}]}
 </script>
 </head>
 <body id="top">
@@ -319,8 +329,9 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
 <main id="main">
 <div class="wrap hero">
   <div>
-    <h1>Claude, set up right for your business. <em>And kept that way.</em></h1>
-    <p class="lede">SwitchFlip is a Denver applied AI company for small and mid-size businesses. We connect Anthropic's Claude to the apps you already use, decide with you what it can and can't touch, train your team, and keep it tuned as new features ship.</p>
+    <p class="kicker">Applied AI engineers, specializing in Anthropic's Claude</p>
+    <h1>AI, set up right for your business. <em>And kept that way.</em></h1>
+    <p class="lede">SwitchFlip is a Denver applied AI company for small and mid-size businesses. We connect AI to the apps you already use, decide with you what it can and can't touch, train your team, and keep it tuned as new features ship.</p>
     <div class="cta-row">
       <a class="btn" href="https://calendar.app.google/6Db1NM3BfXZGpG2U9">Book a free 30-minute call</a>
       <span class="note">No pitch. We'll tell you if it's a fit.</span>
@@ -338,7 +349,7 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
       </div>
     </div>
     <ul class="tasks"><li class="task"><span class="dot"></span><div><div class="what">Starting the week</div><div class="swap how"><span class="before">You check your inbox and your bank account to work out where things stand.</span><span class="after">A short summary is waiting for you with money in, money owed, what's on this week, and anything that needs your attention.</span></div></div><div class="swap time"><span class="before">An hour, every Monday</span><span class="after">A few minutes</span></div></li><li class="task"><span class="dot"></span><div><div class="what">A message comes in after hours</div><div class="swap how"><span class="before">It waits until morning, and by then they may have called someone else.</span><span class="after">They get an answer within minutes that offers a booking, a quote, or a call back. You decide what it's allowed to send.</span></div></div><div class="swap time"><span class="before">The next day</span><span class="after">Minutes</span></div></li><li class="task"><span class="dot"></span><div><div class="what">Overdue invoices</div><div class="swap how"><span class="before">You keep a list and send reminders when you remember to.</span><span class="after">Polite reminders go out on a schedule, and you get a list of the customers worth calling.</span></div></div><div class="swap time"><span class="before">Hours a week</span><span class="after">Minutes a week</span></div></li><li class="task"><span class="dot"></span><div><div class="what">Forms and paperwork</div><div class="swap how"><span class="before">Someone reads each form, email, or PDF and types the details into your system.</span><span class="after">The details are entered for you, and anything unclear is flagged for a person to check.</span></div></div><div class="swap time"><span class="before">Every day</span><span class="after">Seconds each</span></div></li></ul>
-    <p class="foot">These are examples of work Claude can do today. The times are estimates, and we measure your real numbers before and after.</p>
+    <p class="foot">These are examples of work AI can do today. The times are estimates, and we measure your real numbers before and after.</p>
   </div>
 </div>
 
@@ -356,13 +367,13 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
 
 <section id="build"><div class="wrap">
   <h2>What we do.</h2>
-  <p class="sub">The tools keep getting cheaper and easier. What's still hard is deciding what Claude should do in your business, and keeping it right as things change. That's the part we handle.</p>
+  <p class="sub">The tools keep getting cheaper and easier. What's still hard is deciding what AI should do in your business, and keeping it right as things change. That's the part we handle.</p>
   <div class="offers">
     <div class="offer">
       <span class="tag">One time</span>
       <h3>Setup</h3>
-      <p>We get Claude working inside the software you already use, with clear rules from day one.</p>
-      <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Connect your email, calendar, files, and other apps</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Decide what Claude can and can't touch</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Approval rules, so anything that sends, pays, or deletes waits for a person</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>A voice skill, so drafts sound like you</span></li></ul>
+      <p>We get AI working inside the software you already use, with clear rules from day one.</p>
+      <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Connect your email, calendar, files, and other apps</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Decide what your AI can and can't touch</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Approval rules, so anything that sends, pays, or deletes waits for a person</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>A voice skill, so drafts sound like you</span></li></ul>
     </div>
     <div class="offer core">
       <span class="tag">Monthly care plan</span>
@@ -374,11 +385,19 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
       <span class="tag">Flat price</span>
       <h3>Training</h3>
       <p>Your team learns to use AI safely and well, in the tools they actually work in.</p>
-      <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Hands-on workshops for your team</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>One-on-one coaching</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>A plain-English AI use policy</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Refreshers as things change</span></li></ul>
+      <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Hands-on workshops for your team</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>A plain-English AI use policy</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Refreshers as things change</span></li></ul>
     </div>
   </div>
+  <div class="offer coach" id="coaching">
+    <div class="coach-main">
+      <span class="tag">$99 an hour</span>
+      <h3>1:1 coaching</h3>
+      <p>Personal, one-on-one time with Jake. Bring the work you want AI to help with, and we'll work through it together.</p>
+    </div>
+    <ul><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>For an owner, someone on your team, or just you</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>Book one hour, or as many as you want</span></li><li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4.5 10.5l3.5 3.5 7.5-8"/></svg><span>No setup or care plan needed</span></li></ul>
+  </div>
   <div class="extras"><strong>Add-ons when you need them:</strong> extra skills for specific jobs, an agent that takes the first pass on routine work like overdue invoices or a shared inbox, and a website refresh if yours is out of date.</div>
-  <p class="pricing-note">Every project gets a fixed price and a finish date before we start. Pick what you need and skip what you don't.</p>
+  <p class="pricing-note">One-on-one coaching is $99 an hour. Every project gets a fixed price and a finish date before we start. Pick what you need and skip what you don't.</p>
 </div></section>
 
 <section id="upkeep" class="band"><div class="wrap">
@@ -386,17 +405,17 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
   <p class="sub">Anthropic ships new features all the time. That's great news, as long as someone is keeping your setup current.</p>
   <div class="why">
     <div><h3>New features, rolled in</h3><p>When something new ships that helps you, we add it to your setup and show your team how to use it.</p></div>
-    <div><h3>Rules that keep up</h3><p>Your business changes. We update what Claude can touch and who approves what, so it never drifts out of bounds.</p></div>
+    <div><h3>Rules that keep up</h3><p>Your business changes. We update what your AI can touch and who approves what, so it never drifts out of bounds.</p></div>
     <div><h3>Someone to call</h3><p>When something feels off, you don't have to figure it out alone. We're local, and we already know your setup.</p></div>
   </div>
 </div></section>
 
 <section id="how" class="dark"><div class="wrap">
   <h2>How it goes.</h2>
-  <p class="sub">Every client follows the same four steps. We start with the problem you want fixed and add more only after that's working.</p>
+  <p class="sub">Every setup follows the same four steps. We start with the problem you want fixed and add more only after that's working.</p>
   <div class="track">
     <div class="step"><small>Free</small><h3>Intro call</h3><p>Thirty minutes on what's slowing you down. We'll tell you plainly whether AI is a good fit for it, and sometimes it isn't.</p></div>
-    <div class="step"><small>Fixed price and date</small><h3>Setup</h3><p>We agree on the scope, the price, and a finish date. Then we connect Claude to your apps and set the rules with your team.</p></div>
+    <div class="step"><small>Fixed price and date</small><h3>Setup</h3><p>We agree on the scope, the price, and a finish date. Then we connect AI to your apps and set the rules with your team.</p></div>
     <div class="step"><small>At handoff</small><h3>Training</h3><p>We train your team, write down the rules, and hand over full access. You own everything we set up.</p></div>
     <div class="step"><small>Monthly</small><h3>Care plan</h3><p>We keep it tuned, fix what breaks, and roll in new features as they ship. Stay on it as long as it's useful.</p></div>
   </div>
@@ -412,7 +431,7 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
     </div>
     <div>
       <h3>Probably not a fit if</h3>
-      <ul><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>You're looking for a strategy report about AI. Our work is setting things up and keeping them running.</span></li><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>You want everything done at once. We start with one job and move to the next after it's working.</span></li><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>You don't want Claude connected to the software where the work happens, such as your email, files, or accounting.</span></li><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>Nobody on your team can spend an hour a week with us. We need time with the person who does the job today.</span></li><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>You want AI to make final decisions on money, hiring, or legal matters without a person approving them.</span></li></ul>
+      <ul><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>You're looking for a strategy report about AI. Our work is setting things up and keeping them running.</span></li><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>You want everything done at once. We start with one job and move to the next after it's working.</span></li><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>You don't want AI connected to the software where the work happens, such as your email, files, or accounting.</span></li><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>Nobody on your team can spend an hour a week with us. We need time with the person who does the job today.</span></li><li><span class="ic no-ic"><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M5.5 5.5l9 9M14.5 5.5l-9 9"/></svg></span><span>You want AI to make final decisions on money, hiring, or legal matters without a person approving them.</span></li></ul>
     </div>
   </div>
 </div></section>
@@ -421,10 +440,10 @@ footer .logo .mark{height:28px} footer .logo .wordmark{height:17px}
   <h2>Questions people ask.</h2>
   <p class="sub">If yours isn't here, ask it on the intro call.</p>
   <div class="faq">
-    <details><summary>What does it cost?</summary><p>Every project gets a fixed price before we start, so there are no surprises. We share pricing on the intro call once we know what you actually need.</p></details>
-    <details><summary>Do I have to sign up for a care plan?</summary><p>No. You can do setup and training on their own and own everything we build. The care plan is there if you want someone keeping it current.</p></details>
+    <details><summary>What does it cost?</summary><p>One-on-one coaching is $99 an hour. Every project gets a fixed price before we start, so there are no surprises. We share project pricing on the intro call once we know what you actually need.</p></details>
+    <details><summary>Do I have to sign up for a care plan?</summary><p>No. You can do setup, training, or coaching on their own and own everything we build. The care plan is there if you want someone keeping it current.</p></details>
     <details><summary>What if Anthropic ships this for free?</summary><p>Then we roll it into your setup. New features are good for you, and keeping up with them is exactly what the care plan is for.</p></details>
-    <details><summary>Will Claude send things without us knowing?</summary><p>Only if you decide it should. Part of setup is agreeing on what Claude can do alone and what waits for a person, and anything that sends, pays, or deletes starts on the approval list.</p></details>
+    <details><summary>Will the AI send things without us knowing?</summary><p>Only if you decide it should. Part of setup is agreeing on what it can do alone and what waits for a person, and anything that sends, pays, or deletes starts on the approval list.</p></details>
     <details><summary>Do you work outside Denver?</summary><p>We focus on the Denver area, including Westminster, Arvada, Lakewood, and Boulder, so we can show up in person. Remote work elsewhere is possible, so just ask.</p></details>
   </div>
 </div></section>
